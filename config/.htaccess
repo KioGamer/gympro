@@ -1,0 +1,2 @@
+# Proteger carpeta config/ contra acceso directo
+Deny from all
