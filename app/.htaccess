@@ -1,0 +1,2 @@
+# Proteger carpeta app/ contra acceso directo
+Deny from all
