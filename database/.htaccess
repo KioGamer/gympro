@@ -1,0 +1,2 @@
+# Proteger carpeta database/ contra acceso directo
+Deny from all
